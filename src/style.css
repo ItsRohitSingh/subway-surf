@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .glass-panel {
+    @apply bg-white/20 backdrop-blur-md border border-white/30 shadow-lg;
+  }
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  user-select: none;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+canvas {
+    display: block;
+    outline: none;
+}
